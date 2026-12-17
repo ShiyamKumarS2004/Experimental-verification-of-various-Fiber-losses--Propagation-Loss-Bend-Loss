@@ -3,7 +3,7 @@
 # 212223060260
 # Propagation and Bending Losses in Plastic Fiber
 
-## AIM
+## AIM 
 To measure propagation loss & bending losses for two different wavelengths in plastic Fiber provided with the kit.
 
 ---
